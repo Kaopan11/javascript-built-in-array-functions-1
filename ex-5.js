@@ -7,6 +7,9 @@ const students = [
 
 function getAverageStudentScore(students) {
   // Start coding here
-}
+  return students.reduce((acc, curr) => {
+    return acc + (curr.score / students.length) 
+  }, 0);
+};
 
-getAverageStudentScore(students); // Output: 87.5
+console.log(getAverageStudentScore(students)); // Output: 87.5
