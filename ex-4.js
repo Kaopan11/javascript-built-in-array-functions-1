@@ -8,10 +8,15 @@ const todos = [
 
 function getCompletedTodo(todos) {
   // Start coding here
+  let taskCompleted ;
+  if(todos.completed == true){
+    taskCompleted = todos.completed
+  }
+  return taskCompleted
 }
 
-getCompletedTodo(todos);
-
+let result = todos.filter(getCompletedTodo,0)
+console.log(result)
 /* 
 	Output:
 	[
@@ -20,3 +25,5 @@ getCompletedTodo(todos);
 	  { topic: 'Clean the room', completed: true }
 	]
 */
+
+console.log(getCompletedTodo(todos))
